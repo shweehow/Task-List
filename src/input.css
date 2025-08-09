@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+    --color-chestnut: #782F29;
+}
+
+@layer base {
+    body{
+        @apply h-screen w-screen bg-gradient-to-br from-purple-500 to-pink-500;
+    }
+
+    input{
+        @apply relative w-7/10 h-[45px] text-sm text-gray-950 font-medium border-2 border-gray-200 rounded-sm p-[12px];
+    }
+
+    input:focus{
+        @apply outline-0 border-purple-700;
+    }
+
+    span{
+        @apply text-sm;
+    }
+
+    button{
+        @apply px-4 h-full rounded text-sm text-white font-medium bg-purple-700 cursor-pointer;
+    }
+}
+
+@layer components {
+    .container{
+        @apply !w-2/5 min-w-[450px] absolute top-1/2 left-1/2 transform -translate-1/2 py-7 px-10;
+    }
+
+    #newtask{
+        @apply bg-white py-7 px-5 rounded shadow-[0_15px_30px_rgba(0,0,0,0.3)];
+    }
+
+    #push{
+        @apply h-[45px] relative float-right;
+    }
+
+    #tasks{
+        @apply relative w-full bg-white py-7 px-5 mt-[60px] rounded-lg shadow-[0_15px_30px_rgba(0,0,0,0.3)];
+    }
+
+    .task{
+        @apply bg-white h-[50px] py-2 px-2 mt-2 flex items-center justify-between border-b-2 border-gray-300
+    }
+
+    .completed{
+        @apply line-through [text-decoration-thickness:2px];
+    }
+}
+
+@layer utilities {
+
+}
